@@ -5,17 +5,16 @@
 #### Open Source | TrustPhoto: a camera app that gives each photo a public, signed proof page. Phone app, server and website (TypeScript, Expo, Fastify). Apache-2.0 :camera:
 https://github.com/Olwar/trustphoto · live: https://trustphoto.fly.dev
 
-#### C skills | A Tetris Solver :heavy_minus_sign:
-https://github.com/Olwar/fillit
+#### Browser Extension | AI Writing Signs: highlights the telltale signs of AI-generated writing on any web page (Chrome and Firefox) :mag:
+https://github.com/Olwar/ai-slop-extension
+
+#### AI Research | AI Behaviour Lab: experiments on how Claude models behave, with the results published as readable reports :brain:
+https://ai-psychology-lab.vercel.app
+
+#### Forecast Verification | Weather Bench: do the new AI weather models beat Foreca and the Finnish Meteorological Institute? Hourly forecasts scored against 14 FMI observation stations. First result (90 days): ECMWF's AI model AIFS had about 13% lower temperature error than its physics model IFS at day 7. Code not public :sun_behind_rain_cloud:
 
 #### Computer Vision | Program for detecting objects in an uploaded image. Made for Schibsted as a team project. :chair:
 https://github.com/Olwar/tori_classifier
-
-#### Google Cloud | Program for getting speech from a video into grammatically correct text form using GCS (Cloud Storage, Cloud AI) and OpenAI (GPT-3) :cloud:
-https://github.com/Olwar/gcp-video-to-text
-
-#### Sales Prediction | A complete machine learning model development process with excellent documentation and slides for the (fake) CEO :money_mouth_face:
-https://github.com/Olwar/sales-prediction-ex
 
 <!--
 **Olwar/Olwar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
