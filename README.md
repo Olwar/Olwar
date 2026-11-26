@@ -2,6 +2,9 @@
 
 ### ✨ **Highlighted Projects** ✨
 
+#### Open Source | TrustPhoto: a camera app that gives each photo a public, signed proof page. Phone app, server and website (TypeScript, Expo, Fastify). Apache-2.0 :camera:
+https://github.com/Olwar/trustphoto · live: https://trustphoto.fly.dev
+
 #### C skills | A Tetris Solver :heavy_minus_sign:
 https://github.com/Olwar/fillit
 
